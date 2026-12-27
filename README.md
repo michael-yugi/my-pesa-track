@@ -1,2 +1,2 @@
 # my-pesa-track.
-It is a personal phone tracker.
+It is a personal phone pesa tracker.
