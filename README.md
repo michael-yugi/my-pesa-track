@@ -1,5 +1,4 @@
 # my-pesa-track.
 
-It is a personal phone Pesa tracker.
-
-it tracks your expenses.
+-It is a personal phone Pesa tracker.
+-it tracks your expenses.
